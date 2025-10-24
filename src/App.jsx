@@ -1,0 +1,1 @@
+[El contenido del canvas actual iría aquí, pero lo simplificamos para empaquetar la estructura.]
